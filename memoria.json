@@ -1,0 +1,28 @@
+{
+  "history": [
+    {
+      "type": "human",
+      "content": "Hola me llamo christian y tengo 20 años, me gustan los coches"
+    },
+    {
+      "type": "ai",
+      "content": "¡Hola Christian! Es un placer conocerte. Tienes 20 años y te encantan los coches, ¡eso suena genial!\n\n¿Hay algún tipo de coche en particular que te guste más, o quizás alguna marca o modelo que te apasione?"
+    },
+    {
+      "type": "human",
+      "content": "Que sabes de mi?"
+    },
+    {
+      "type": "ai",
+      "content": "¡Claro! Hasta ahora sé que:\n\n*   Te llamas **Christian**.\n*   Tienes **20 años**.\n*   Te **gustan mucho los coches**."
+    },
+    {
+      "type": "human",
+      "content": "que sabes de mi?"
+    },
+    {
+      "type": "ai",
+      "content": "¡Claro! Lo que sé de ti es:\n\n*   Te llamas **Christian**.\n*   Tienes **20 años**.\n*   Te **gustan mucho los coches**."
+    }
+  ]
+}

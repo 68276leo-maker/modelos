@@ -1,3 +1,4 @@
+import torch
 from PyQt5 import QtWidgets
 import sys
 from load.load_ventana_principal import Load_ventana_principal
